@@ -1,6 +1,8 @@
 Revision history for Perl extension Template::Plugin::NoFollow
 
 {{$NEXT}}
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 1.04      2021-01-12 10:55:00-08:00 America/Vancouver
     - Bump minimum required Perl to 5.08
